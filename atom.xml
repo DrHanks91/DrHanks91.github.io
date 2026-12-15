@@ -40,11 +40,27 @@
     <author>
       <name>王海全</name>
     </author>
+    <category term="Undergraduate" scheme="http://drhanks91.github.io/tags/Undergraduate/"/>
+    <category term="Graduation Thesis" scheme="http://drhanks91.github.io/tags/Graduation-Thesis/"/>
+    <content>
+      <![CDATA[<center>  <font size="5">    <a>      <b>Latest Announcements</b>    </a>  </font></center><h1>Preparation for basic software</h1><h2 id="Model-construction">Model construction</h2><ol><li>3D model software: <strong>CATIA</strong> (P3 V5-R6 2022)</li></ol><blockquote><p><s>SolidWorks is not allowed.</s></p></blockquote><ol start="2"><li>2D model software: <strong>AutoCAD Mechanical</strong> (2022)</li></ol><blockquote><p>(Note: Use the Mechanical version)</p></blockquote><h2 id="Plotting-calculating-and-output-figures">Plotting, calculating and output figures</h2><ol><li><strong>Matlab</strong> (R2024b)</li></ol><h2 id="Simulation">Simulation</h2><ol><li><strong>Ansys workbench</strong> (2024R1)</li></ol><h2 id="Document-Writing-Tools">Document Writing Tools</h2><ol><li><strong>MS Word</strong></li></ol><blockquote><p><s>WPS Office is not allowed</s></p></blockquote><ol start="2"><li>Reference Manager for word: <strong>Endnote X9</strong>.</li></ol><blockquote><p>(Search for “endnote x9 CAS site license” for installation packages). <s>Versions 20 or above are not recommended</s></p></blockquote><ol start="3"><li>Equation input software in word: <strong>Mathtype 6</strong></li></ol><h2 id="Illustration-Software">Illustration Software</h2><ol><li><strong>Adobe Illustrator</strong> (2022 v26.1)</li></ol><blockquote><p>This is for making  images in documentation</p></blockquote><h2 id="Presentation-Software">Presentation Software</h2><ol><li><strong>MS PowerPoint</strong></li></ol><blockquote><p>Note: <s>WPS Office is not allowed</s></p></blockquote><center>  <font size="5">    <a>      <b>Past Announcements </b>    </a>  </font></center><h1>General Notices</h1><ol><li><a href="https://www2.ncwu.edu.cn/jiaowu/info/1008/3014.htm">Notice on the Implementation of Undergraduate Graduation Project (Thesis) for the Class of 2027</a></li></ol><h1>Schedule for Undergraduate Graduation Project (Thesis), Class of 2027</h1><table><thead><tr><th>Timeline</th><th>Tasks</th></tr></thead><tbody><tr><td>Before Nov 16, 2026 (Week 12)</td><td>Complete system information verification and preparatory work</td></tr><tr><td>Before Nov 27, 2026 (Week 13)</td><td>Organize topic selection review and release the list</td></tr><tr><td>Before Dec 11, 2026 (Week 15)</td><td>Finalize topic selection</td></tr><tr><td>Before Dec 18, 2026 (Week 16)</td><td>Supervisors issue assignment documents</td></tr><tr><td>Before Jan 8, 2027 (Week 19)</td><td>Complete proposal defense and confirm the proposal report</td></tr><tr><td>Before Mar 31, 2027 (Week 6)</td><td>Complete mid-term defense and relevant inspections</td></tr><tr><td>Before May 28, 2027 (Week 14)</td><td>Finish cross-review, similarity check, defense and external review</td></tr><tr><td>May 28, 2027</td><td>Enter graduation project (thesis) scores into the system</td></tr></tbody></table>]]>
+    </content>
     <id>http://drhanks91.github.io/blog/20261215BachelorOfYear27Plan-Forienger.html</id>
     <link href="http://drhanks91.github.io/blog/20261215BachelorOfYear27Plan-Forienger.html"/>
     <published>2026-12-15T05:39:24.000Z</published>
-    <title>20261126BachelorOfYear27Plan_Forienger</title>
-    <updated>2026-12-15T05:39:24.070Z</updated>
+    <summary>
+      <![CDATA[<center>
+  <font size="5">
+    <a>
+      <b>Latest Announcements</b>
+    </a>
+  </font>
+</center>
+<h1>Preparation for basic software</h1>
+<h]]>
+    </summary>
+    <title>Notice for 2027 Graduates</title>
+    <updated>2026-12-15T06:06:20.605Z</updated>
   </entry>
   <entry>
     <author>
