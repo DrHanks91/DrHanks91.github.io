@@ -106,7 +106,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-主页"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>主页</a></li><li class="menu-item menu-item-博士生培养"><a href="/DoctoralStudent/" rel="section"><i class="fa fa-user-md fa-fw"></i>博士生培养</a></li><li class="menu-item menu-item-硕士生培养"><a href="/MasterStudent/" rel="section"><i class="fa fa-wheelchair-alt fa-fw"></i>硕士生培养</a></li><li class="menu-item menu-item-本科生培养"><a href="/BachelorStudent/" rel="section"><i class="fa fa-wheelchair fa-fw"></i>本科生培养</a></li><li class="menu-item menu-item-标签"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-相关链接"><a href="/links/" rel="section"><i class="fa fa-solid fa-link fa-fw"></i>相关链接</a></li><li class="menu-item menu-item-所有博客"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>所有博客</a></li><li class="menu-item menu-item-资助说明"><a href="/Sponsor/" rel="section"><i class="fa fa-solid fa-diagram-project fa-fw"></i>资助说明</a></li><li class="menu-item menu-item-关于作者"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于作者</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-主页"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>主页</a></li><li class="menu-item menu-item-标签"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-相关链接"><a href="/links/" rel="section"><i class="fa fa-solid fa-link fa-fw"></i>相关链接</a></li><li class="menu-item menu-item-所有博客"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>所有博客</a></li><li class="menu-item menu-item-合作说明"><a href="/Sponsor/" rel="section"><i class="fa fa-solid fa-diagram-project fa-fw"></i>合作说明</a></li><li class="menu-item menu-item-关于作者"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于作者</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
         </a>
@@ -169,13 +169,13 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">22</span>
+          <span class="site-state-item-count">23</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">14</span>
+        <span class="site-state-item-count">16</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -207,6 +207,99 @@
     </div>
 
     <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="http://drhanks91.github.io/blog/20251227BachelorLatexModify.html">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="Dr.Hanks">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Fluid Power & Intelligent Control Lab">
+      <meta itemprop="description" content="">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Fluid Power & Intelligent Control Lab">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog/20251227BachelorLatexModify.html" class="post-title-link" itemprop="url">毕设Latex模板更改说明</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2025-12-27 18:19:53" itemprop="dateCreated datePublished" datetime="2025-12-27T18:19:53+08:00">2025-12-27</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-01-10 21:27:02" itemprop="dateModified" datetime="2026-01-10T21:27:02+08:00">2026-01-10</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>对于毕设LaTex模版作出以下更改：</p>
+<h1>更改1: 章节首页没有页眉的问题</h1>
+<h2 id="修改preamble-tex文件">修改preamble.tex文件</h2>
+<p>对<strong>fancyhdr</strong>宏包的定义作出修改。</p>
+<p>修改前（只修改此模块，其他勿动）：</p>
+<figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">%----------------------------\usepackage&#123;fancyhdr&#125;</span></span><br><span class="line"><span class="keyword">\usepackage</span>&#123;fancyhdr&#125;</span><br><span class="line"><span class="keyword">\pagestyle</span>&#123;fancy&#125;</span><br><span class="line"><span class="keyword">\fancyhf</span>&#123;&#125;</span><br><span class="line"><span class="keyword">\fancyhead</span>[C]&#123;<span class="keyword">\songti</span><span class="keyword">\zihao</span>&#123;-5&#125; <span class="keyword">\headTitle</span>&#125;</span><br><span class="line"><span class="keyword">\fancyfoot</span>[C]&#123;<span class="keyword">\thepage</span>&#125;</span><br><span class="line"><span class="comment">% 设置页眉下划线宽度，例如0.4pt</span></span><br><span class="line"><span class="keyword">\renewcommand</span>&#123;<span class="keyword">\headrulewidth</span>&#125;&#123;0.4pt&#125;</span><br><span class="line"><span class="keyword">\renewcommand</span>&#123;<span class="keyword">\footrulewidth</span>&#125;&#123;0pt&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">% 关键新增：重定义plain样式（章节首页默认样式），使其与fancy样式一致</span></span><br><span class="line"><span class="keyword">\fancypagestyle</span>&#123;plain&#125;&#123;</span><br><span class="line">	<span class="keyword">\fancyhf</span>&#123;&#125;  <span class="comment">% 清空原有页眉页脚</span></span><br><span class="line">	<span class="keyword">\fancyfoot</span>[C]&#123;<span class="keyword">\thepage</span>&#125;  <span class="comment">% 仅保留页脚页码，移除页眉</span></span><br><span class="line">	<span class="keyword">\renewcommand</span>&#123;<span class="keyword">\headrulewidth</span>&#125;&#123;0pt&#125;  <span class="comment">% 页眉线也移除</span></span><br><span class="line">	<span class="keyword">\renewcommand</span>&#123;<span class="keyword">\footrulewidth</span>&#125;&#123;0pt&#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="comment">%----------------------------\usepackage&#123;fancyhdr&#125;</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<p>修改后（只修改此模块，其他勿动）：</p>
+<figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">%----------------------------\usepackage&#123;fancyhdr&#125;</span></span><br><span class="line"><span class="keyword">\usepackage</span>&#123;fancyhdr&#125;</span><br><span class="line"><span class="keyword">\pagestyle</span>&#123;fancy&#125;</span><br><span class="line"><span class="keyword">\fancyhf</span>&#123;&#125;</span><br><span class="line"><span class="keyword">\fancyhead</span>[C]&#123;<span class="keyword">\songti</span><span class="keyword">\zihao</span>&#123;-5&#125; <span class="keyword">\headTitle</span>&#125;</span><br><span class="line"><span class="keyword">\fancyfoot</span>[C]&#123;<span class="keyword">\thepage</span>&#125;</span><br><span class="line"><span class="comment">% 设置页眉下划线宽度，例如0.4pt</span></span><br><span class="line"><span class="keyword">\renewcommand</span>&#123;<span class="keyword">\headrulewidth</span>&#125;&#123;0.4pt&#125;</span><br><span class="line"><span class="keyword">\renewcommand</span>&#123;<span class="keyword">\footrulewidth</span>&#125;&#123;0pt&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">% 关键新增：重定义plain样式（章节首页默认样式），使其与fancy样式一致</span></span><br><span class="line"><span class="keyword">\fancypagestyle</span>&#123;plain&#125;&#123;</span><br><span class="line">	<span class="keyword">\fancyhf</span>&#123;&#125;  <span class="comment">% 清空原有页眉页脚</span></span><br><span class="line">	<span class="keyword">\fancyhead</span>[C]&#123;<span class="keyword">\songti</span><span class="keyword">\zihao</span>&#123;-5&#125; <span class="keyword">\headTitle</span>&#125;	<span class="comment">%同时显示章节首页页眉</span></span><br><span class="line">	<span class="keyword">\fancyfoot</span>[C]&#123;<span class="keyword">\thepage</span>&#125;</span><br><span class="line">	<span class="keyword">\renewcommand</span>&#123;<span class="keyword">\headrulewidth</span>&#125;&#123;0.4pt&#125;</span><br><span class="line">	<span class="keyword">\renewcommand</span>&#123;<span class="keyword">\footrulewidth</span>&#125;&#123;0pt&#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="comment">%----------------------------\usepackage&#123;fancyhdr&#125;</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h2 id="修改chapter-1-tex文件">修改chapter_1.tex文件</h2>
+<p>删除首行，修改前（展示部分代码）：</p>
+<figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">\pagestyle</span>&#123;fancy&#125;</span><br><span class="line"><span class="keyword">\chapter</span>&#123;引言&#125;</span><br><span class="line"><span class="keyword">\section</span>&#123;背景介绍&#125;</span><br></pre></td></tr></table></figure>
+<p>修改后（删除首行）：</p>
+<figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">\chapter</span>&#123;引言&#125;</span><br><span class="line"><span class="keyword">\section</span>&#123;背景介绍&#125;</span><br></pre></td></tr></table></figure>
+<h1>更改2: 对注释错误进行更改</h1>
+<p>在preamble中，对参考文献的修改中注释错误。<br>
+修改前（展示部分代码）：</p>
+<figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sorting=none,         <span class="comment">% 按姓名、标题、年份排序</span></span><br></pre></td></tr></table></figure>
+<p>修改后（删除首行）：</p>
+<figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sorting=none,         <span class="comment">% 按正文中引用顺序排序</span></span><br></pre></td></tr></table></figure>
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
 
     
 
